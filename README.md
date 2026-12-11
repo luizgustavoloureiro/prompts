@@ -86,3 +86,7 @@ portfolio construction.
 arbitrage, convertibles, systematic fixed income and credit, crypto
 grid/stablecoin/cross-chain, index reconstitution costs, tax-efficient
 factor investing. Batches continue without per-batch chat approval.
+
+## Backfill batch 5 (added 11 Dec 2026)
+
+20 more prompt files: 6 OB, 7 PD, 7 scored testable. Themes: microstructure queue/auction/tick-size, 0DTE and dispersion options, crypto momentum/reversal/arbitrage.
