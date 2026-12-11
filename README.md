@@ -72,3 +72,10 @@ Testable: 8.5 dynamic-stock-bond-gold-volatility-control,
 testable. Themes: Hawkes order flow, spoofability, options informed
 trading and IV mispricing, factor residuals, trend-following systems,
 perpetual-futures funding/basis, and insider purchases.
+
+## Backfill batch 3 (added 11 Dec 2026)
+
+20 more prompt files: 4 OB, 9 PD, 7 scored testable. Themes: level-3
+depth, ETF premium/discount, earnings drift and language, retail order
+flow and routing, carry decay, volatility forecasting, low-risk
+portfolio construction.
