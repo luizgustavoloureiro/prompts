@@ -79,3 +79,10 @@ perpetual-futures funding/basis, and insider purchases.
 depth, ETF premium/discount, earnings drift and language, retail order
 flow and routing, carry decay, volatility forecasting, low-risk
 portfolio construction.
+
+## Backfill batch 4 (added 11 Dec 2026)
+
+20 more prompt files: 1 OB, 12 PD, 7 scored testable. Themes: merger
+arbitrage, convertibles, systematic fixed income and credit, crypto
+grid/stablecoin/cross-chain, index reconstitution costs, tax-efficient
+factor investing. Batches continue without per-batch chat approval.
