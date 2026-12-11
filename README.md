@@ -90,3 +90,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 5 (added 11 Dec 2026)
 
 20 more prompt files: 6 OB, 7 PD, 7 scored testable. Themes: microstructure queue/auction/tick-size, 0DTE and dispersion options, crypto momentum/reversal/arbitrage.
+
+## Backfill batch 6 (added 11 Dec 2026)
+
+20 more prompt files: 0 OB, 10 PD, 10 scored testable. Themes: equity anomalies (accruals, quality, issuance, crowding), events (lockups, dividends, spinoffs), momentum/reversal, portfolio optimizers.
