@@ -65,3 +65,10 @@ Testable: 8.5 dynamic-stock-bond-gold-volatility-control,
 8.0 network-momentum, 7.5 ou-pairs-trading,
 7.0 crypto-volatility-managed-momentum,
 6.5 gold-trend-momentum-forecast-to-fill.
+
+## Backfill batch 2 (added 11 Dec 2026)
+
+20 more prompt files from the last four years: 5 OB, 8 PD, 7 scored
+testable. Themes: Hawkes order flow, spoofability, options informed
+trading and IV mispricing, factor residuals, trend-following systems,
+perpetual-futures funding/basis, and insider purchases.
