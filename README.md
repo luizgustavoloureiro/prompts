@@ -13,6 +13,10 @@ Build prompts for financial-market strategy papers, from daily paper triage.
   - A score would imply we tested it. We did not.
 
 Unavailable-to-test files live in `unavailable-to-test/`.
+Testable files live in `testable/`.
+
+Each file is simple: a title, a link to the paper, and one build prompt.
+Scores are triage implementability out of 10, not a performance promise.
 
 ## Why unavailable
 
@@ -39,3 +43,25 @@ strategies cannot be honestly backtested here.
 - [OB - order-flow-signal-extraction](unavailable-to-test/OB%20-%20order-flow-signal-extraction.md)
 - [OB - transient-price-impact](unavailable-to-test/OB%20-%20transient-price-impact.md)
 - [OB - cost-aware-rfq-inventory](unavailable-to-test/OB%20-%20cost-aware-rfq-inventory.md)
+
+## Backfill — last 4 years (2023–2026, added 11 Dec 2026)
+
+First backfill batch: 20 prompt files researched from papers of the last
+four years — 10 OB, 5 PD, and 5 scored testable. This is a curated start,
+not every paper published in that window. Daily triage keeps feeding it.
+
+Unavailable to test, order book: clusterlob-participant-clustering,
+rl-limit-order-execution, lob-simulation-knn-resampling,
+lstm-optimal-execution, metaorder-impact-zero-intelligence,
+microprice-tsetlin, boltzmann-price-imbalance,
+adaptive-market-making-inventory, robust-market-making-quote-or-not,
+deep-lob-forecasting.
+
+Unavailable to test, paid data: chatgpt-news-momentum,
+earnings-speaker-sentiment, text-to-alpha-disclosures,
+earnings-press-release-structure, earnings-call-deep-learning.
+
+Testable: 8.5 dynamic-stock-bond-gold-volatility-control,
+8.0 network-momentum, 7.5 ou-pairs-trading,
+7.0 crypto-volatility-managed-momentum,
+6.5 gold-trend-momentum-forecast-to-fill.
