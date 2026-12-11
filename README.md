@@ -94,3 +94,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 6 (added 11 Dec 2026)
 
 20 more prompt files: 0 OB, 10 PD, 10 scored testable. Themes: equity anomalies (accruals, quality, issuance, crowding), events (lockups, dividends, spinoffs), momentum/reversal, portfolio optimizers.
+
+## Backfill batch 7 (added 11 Dec 2026)
+
+20 more prompt files: 2 OB, 8 PD, 10 scored testable. Themes: Treasury/electricity book depth, FX/commodity/bond signals, macro nowcasting, backtest leakage/validation methodology.
