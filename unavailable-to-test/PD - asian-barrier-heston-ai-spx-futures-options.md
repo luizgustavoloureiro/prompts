@@ -1,0 +1,5 @@
+# PD - asian-barrier-heston-ai-spx-futures-options (2023)
+
+Paper: https://www.iieta.org/journals/mmep/paper/10.18280/mmep.100519
+
+Prompt: Calibrate Heston+AI to S&P 500 futures vanilla options (licensed CME) and price Asian/up-and-out/down-and-out barriers vs OTC marks; barrier hedging slippage near knock-out. State kill criteria first: kill if out-of-sample edge/forecast gain disappears after realistic costs (option bid-ask/half-spread per leg, underlying hedge slippage, fees, financing/margin and roll), if results hinge on one crisis/regime or a handful of days, or if point-in-time data cannot be obtained as named. Use walk-forward/expanding-window OOS with purged overlaps, report drawdown/tail loss and turnover, and compare the simplest benchmark (VIX/HAR/delta hedge/buy-and-hold as applicable). Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

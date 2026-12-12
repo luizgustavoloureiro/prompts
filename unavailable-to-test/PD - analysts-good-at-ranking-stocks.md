@@ -1,0 +1,5 @@
+# PD - analysts-good-at-ranking-stocks (2025)
+
+Paper: https://paperswithbacktest.com/api/paper/analysts-are-good-at-ranking-stocks/pdf
+
+Prompt: Unavailable to test without paid data: build the research design for within-analyst demeaned target-price rankings; needs analyst-level I/B/E/S target price history. Research only, no automatic trades. Do not substitute survivorship-biased or restated free data; specify the exact point-in-time licensed dataset, licensing cost check, borrow/short-sale costs where relevant, walk-forward/out-of-sample protocol, drawdown/turnover reporting, and kill criteria stated first (kill if net OOS alpha <= 0 after all costs). Paper claims are unproven until replicated after costs. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

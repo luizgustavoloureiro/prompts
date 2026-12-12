@@ -1,0 +1,5 @@
+# PD - market-leverage-debt-heterogeneity (2024)
+
+Paper: https://www.thefreelibrary.com/Market+leverage%2c+debt+heterogeneity%2c+and+equity+returns.-a0829797379
+
+Prompt: Unavailable to test without paid data: build the research design for market leverage sorts conditioned on debt-component heterogeneity; needs Capital IQ debt structure plus Compustat. Research only, no automatic trades. Do not substitute survivorship-biased or restated free data; specify the exact point-in-time licensed dataset, licensing cost check, borrow/short-sale costs where relevant, walk-forward/out-of-sample protocol, drawdown/turnover reporting, and kill criteria stated first (kill if net OOS alpha <= 0 after all costs). Paper claims are unproven until replicated after costs. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

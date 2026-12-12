@@ -1,0 +1,5 @@
+# PD - realized-garch-skewt-ftse (2025)
+
+Paper: https://ideas.repec.org/a/gam/jecnmx/v13y2025i3p33-d1742320.html
+
+Prompt: Needs FTSE realized measures from intraday data; compare skew-t realized-GARCH variants, real-time GARCH and ASHARV for vol and 1% VaR with proper scoring. State kill criteria first: kill if out-of-sample edge/forecast gain disappears after realistic costs (option bid-ask/half-spread per leg, underlying hedge slippage, fees, financing/margin and roll), if results hinge on one crisis/regime or a handful of days, or if point-in-time data cannot be obtained as named. Use walk-forward/expanding-window OOS with purged overlaps, report drawdown/tail loss and turnover, and compare the simplest benchmark (VIX/HAR/delta hedge/buy-and-hold as applicable). Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

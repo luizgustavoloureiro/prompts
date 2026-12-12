@@ -1,0 +1,5 @@
+# PD - family-ownership-accrual-anomaly (2026)
+
+Paper: https://ideas.repec.org/a/wsi/tijaxx/v61y2026i02ns1094406025500106.html
+
+Prompt: Unavailable to test without paid data: build the research design for accrual sorts conditioned on family ownership; needs ownership and point-in-time accounting data, be skeptical of claimed 18.7%/year family-firm hedge return. Research only, no automatic trades. Do not substitute survivorship-biased or restated free data; specify the exact point-in-time licensed dataset, licensing cost check, borrow/short-sale costs where relevant, walk-forward/out-of-sample protocol, drawdown/turnover reporting, and kill criteria stated first (kill if net OOS alpha <= 0 after all costs). Paper claims are unproven until replicated after costs. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

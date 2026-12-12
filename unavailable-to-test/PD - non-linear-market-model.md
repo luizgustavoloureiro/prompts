@@ -1,0 +1,5 @@
+# PD - non-linear-market-model (2024)
+
+Paper: https://www.fmaconferences.org/Derivatives2024/39.pdf
+
+Prompt: Unavailable to test without paid data: build the research design for non-linear market beta estimation; needs options data (OptionMetrics) for state-contingent exposures. Research only, no automatic trades. Do not substitute survivorship-biased or restated free data; specify the exact point-in-time licensed dataset, licensing cost check, borrow/short-sale costs where relevant, walk-forward/out-of-sample protocol, drawdown/turnover reporting, and kill criteria stated first (kill if net OOS alpha <= 0 after all costs). Paper claims are unproven until replicated after costs. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

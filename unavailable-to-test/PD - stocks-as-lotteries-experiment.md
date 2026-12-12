@@ -1,0 +1,5 @@
+# PD - stocks-as-lotteries-experiment (2026)
+
+Paper: https://academic.oup.com/rfs/advance-article/doi/10.1093/rfs/hhag070/8747385
+
+Prompt: Unavailable to test without paid data: build the research design for lottery-preference experimental design; not directly tradable, needs experiment/subject data rather than price history. Research only, no automatic trades. Do not substitute survivorship-biased or restated free data; specify the exact point-in-time licensed dataset, licensing cost check, borrow/short-sale costs where relevant, walk-forward/out-of-sample protocol, drawdown/turnover reporting, and kill criteria stated first (kill if net OOS alpha <= 0 after all costs). Paper claims are unproven until replicated after costs. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

@@ -1,0 +1,5 @@
+# PD - carbon-regulation-china-bond-spreads (2024)
+
+Paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4875560
+
+Prompt: Test whether carbon regulatory enforcement widens spreads of carbon-intensive issuers via default risk. Data/universe: China corporate bond yields, regional enforcement, emissions; point-in-time, no look-ahead, pre-register signal and rebalance. Costs: onshore access/QFII costs, illiquidity haircut; report gross vs net, turnover, drawdown and capacity. Walk-forward out-of-sample (expanding window, untouched final holdout) vs duration/rating-matched benchmark. Kill criteria first: stop if spread effect not concentrated in strict regions OOS. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

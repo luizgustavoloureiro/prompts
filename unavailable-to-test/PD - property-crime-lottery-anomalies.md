@@ -1,0 +1,5 @@
+# PD - property-crime-lottery-anomalies (2024)
+
+Paper: https://ideas.repec.org/a/eee/glofin/v59y2024ics1044028323001229.html
+
+Prompt: Unavailable to test without paid data: build the research design for MAX lottery sorts conditioned on regional property crime; needs HQ location, crime data and CRSP daily panel. Research only, no automatic trades. Do not substitute survivorship-biased or restated free data; specify the exact point-in-time licensed dataset, licensing cost check, borrow/short-sale costs where relevant, walk-forward/out-of-sample protocol, drawdown/turnover reporting, and kill criteria stated first (kill if net OOS alpha <= 0 after all costs). Paper claims are unproven until replicated after costs. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

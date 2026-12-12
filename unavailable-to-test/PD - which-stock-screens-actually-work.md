@@ -1,0 +1,5 @@
+# PD - which-stock-screens-actually-work (2026)
+
+Paper: https://zenodo.org/records/20650537/files/Which_Stock_Screens_Actually_Work_v1.0.pdf?download=1
+
+Prompt: Unavailable to test without paid data: build the research design for 16 fundamental screens (ROIC/value/quality) audit; needs point-in-time S&P 500 membership and fundamentals, be skeptical of single-regime 2010-2024 results. Research only, no automatic trades. Do not substitute survivorship-biased or restated free data; specify the exact point-in-time licensed dataset, licensing cost check, borrow/short-sale costs where relevant, walk-forward/out-of-sample protocol, drawdown/turnover reporting, and kill criteria stated first (kill if net OOS alpha <= 0 after all costs). Paper claims are unproven until replicated after costs. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

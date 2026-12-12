@@ -1,0 +1,5 @@
+# PD - costs-benefits-leveraged-etfs-launches (2026)
+
+Paper: https://export.arxiv.org/pdf/2611.01392
+
+Prompt: With LETF AUM/flows, launch universe, fees and financing spreads, decompose volatility drag/fees/funding/timing; single-stock launch selection is central. Include all fees, spreads, turnover, financing/borrow and taxes where relevant; walk-forward/out-of-sample only, report drawdowns, pre-state kill criteria, and treat paper/vendor claims as unproven until replicated after costs. Research only, no automatic trades. Needs paid/licensed/proprietary data named in prompt; if unavailable stop and say so, never fabricate or substitute look-ahead data. No score until licensed data exists. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

@@ -1,0 +1,5 @@
+# PD - cee-fx-option-iv-drivers (2026)
+
+Paper: https://ideas.repec.org/a/prg/jnlpep/v2026y2026i1id906p1-27.html
+
+Prompt: CEE FX option straddle/risk-reversal IV determinants 2010-2025 from OTC quotes (Bloomberg/Refinitiv); error-correction, spot-vol correlation, semi-liquid spread costs. State kill criteria first: kill if out-of-sample edge/forecast gain disappears after realistic costs (option bid-ask/half-spread per leg, underlying hedge slippage, fees, financing/margin and roll), if results hinge on one crisis/regime or a handful of days, or if point-in-time data cannot be obtained as named. Use walk-forward/expanding-window OOS with purged overlaps, report drawdown/tail loss and turnover, and compare the simplest benchmark (VIX/HAR/delta hedge/buy-and-hold as applicable). Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

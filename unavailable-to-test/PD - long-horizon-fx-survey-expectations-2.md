@@ -1,0 +1,5 @@
+# PD - long-horizon-fx-survey-expectations-2 (2023)
+
+Paper: https://papers.ssrn.com/sol3/Delivery.cfm/4545603.pdf?abstractid=4545603&mirid=1
+
+Prompt: Test: survey 2y FX expectations explained by risk-neutral covariance/real FX/current account; needs licensed survey panel. Point-in-time only, pre-register signal/rebalance, no look-ahead. Costs: FX forwards 1-5bp, survey licence; report gross vs net, turnover, drawdown, capacity. Walk-forward out-of-sample with untouched final holdout vs matched benchmark (random walk / static hedge / no-change as appropriate). Kill criteria first: stop if residual survey info forecasts appreciation OOS (contradicts spanning). Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

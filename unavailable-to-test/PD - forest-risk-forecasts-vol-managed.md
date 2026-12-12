@@ -1,0 +1,5 @@
+# PD - forest-risk-forecasts-vol-managed (2023)
+
+Paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4253698
+
+Prompt: Test whether tree-ML + long-memory panel vol forecasts improve vol-managed and min-var portfolios. Data gate first: this needs licensed panel of 1131 stocks with characteristics; if unavailable stop and say so, never substitute look-ahead or survivorship-biased data. If licensed data exists: point-in-time universe, walk-forward/out-of-sample split frozen before tuning, charge spread/fees/slippage/financing and turnover at 1x and 2x assumed costs, report Sharpe, max drawdown, CVaR95 and capacity. Kill criteria stated first: kill if net OOS Sharpe does not beat the simple benchmark (60/40, 1/N or ERC as appropriate) or tail benefit vanishes at 2x costs. No score until licensed data exists. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

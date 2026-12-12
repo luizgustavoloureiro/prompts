@@ -1,0 +1,5 @@
+# OB - combinatorial-arbitrage-prediction-markets (2026)
+
+Paper: https://arxiv.org/html/2610.23517v3
+
+Prompt: Skeptical research prompt, no score: needs full-depth Polymarket order-book replay (73bn messages) plus logical-relation graph to claim 3.5%/week; public fills cannot prove executable depth or queue position. State exactly which licensed/proprietary dataset is required and stop if unavailable - never fabricate order-book, relay, label or tick data. If data is obtained, pre-register kill criteria, include gas, priority/bundle bids, MEV leakage, fees, slippage, latency and capital lockup, and validate strictly out-of-sample after all costs; kill if edge exists only at displayed depth, zero latency or in-sample labels. Research only, no automatic trades. Use licensed Reuters/LSEG order-book depth via https://github.com/Refinitiv/Real-Time-SDK (EMA/ETA, MarketByOrder/MarketByPrice); SDK open source, feed needs entitlement. If licensed depth is unavailable, stop and say so - never fabricate book data. Include fees, spread, slippage, queue and latency, test out of sample after costs, state kill criteria first.

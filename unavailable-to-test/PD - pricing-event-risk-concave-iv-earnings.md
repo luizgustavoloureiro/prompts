@@ -1,0 +1,5 @@
+# PD - pricing-event-risk-concave-iv-earnings (2025)
+
+Paper: https://livrepository.liverpool.ac.uk/3190910/
+
+Prompt: Short-dated equity option IV concavity before earnings (OptionMetrics + IBES dates): delta-neutral straddle/strangle/calendar returns net spreads, bimodal distribution signal. State kill criteria first: kill if out-of-sample edge/forecast gain disappears after realistic costs (option bid-ask/half-spread per leg, underlying hedge slippage, fees, financing/margin and roll), if results hinge on one crisis/regime or a handful of days, or if point-in-time data cannot be obtained as named. Use walk-forward/expanding-window OOS with purged overlaps, report drawdown/tail loss and turnover, and compare the simplest benchmark (VIX/HAR/delta hedge/buy-and-hold as applicable). Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

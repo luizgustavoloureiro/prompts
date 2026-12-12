@@ -1,0 +1,5 @@
+# PD - generalized-bs-stochastic-string-levy-jumps (2023)
+
+Paper: https://www.mdpi.com/2227-7390/12/1/82
+
+Prompt: Fit GBS+LN/DE/CGMY/GH jump models to SPX call skews across vol regimes (licensed options); in-sample fit must become OOS smile forecast net spreads. State kill criteria first: kill if out-of-sample edge/forecast gain disappears after realistic costs (option bid-ask/half-spread per leg, underlying hedge slippage, fees, financing/margin and roll), if results hinge on one crisis/regime or a handful of days, or if point-in-time data cannot be obtained as named. Use walk-forward/expanding-window OOS with purged overlaps, report drawdown/tail loss and turnover, and compare the simplest benchmark (VIX/HAR/delta hedge/buy-and-hold as applicable). Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

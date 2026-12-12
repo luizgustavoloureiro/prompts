@@ -1,0 +1,5 @@
+# PD - mutual-fund-multi-period-performance-ranks (2024)
+
+Paper: https://ideas.repec.org/a/eee/finlet/v59y2024ics1544612323010838.html
+
+Prompt: With survivorship-free fund returns/flows, test multi-period rank persistence over 3 years vs single-period ranks, including dead funds, loads and turnover. Include all fees, spreads, turnover, financing/borrow and taxes where relevant; walk-forward/out-of-sample only, report drawdowns, pre-state kill criteria, and treat paper/vendor claims as unproven until replicated after costs. Research only, no automatic trades. Needs paid/licensed/proprietary data named in prompt; if unavailable stop and say so, never fabricate or substitute look-ahead data. No score until licensed data exists. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

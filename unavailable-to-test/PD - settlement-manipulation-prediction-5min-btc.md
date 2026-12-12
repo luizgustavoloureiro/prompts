@@ -1,0 +1,5 @@
+# PD - settlement-manipulation-prediction-5min-btc (2026)
+
+Paper: https://arxiv.org/html/2606.31675
+
+Prompt: Skeptical research prompt, no score: needs tick-level Binance spot order flow around Polymarket 5-min BTC settlement to separate manipulation from information; public candles insufficient for reversal attribution. State exactly which licensed/proprietary dataset is required and stop if unavailable - never fabricate order-book, relay, label or tick data. If data is obtained, pre-register kill criteria, include gas, priority/bundle bids, MEV leakage, fees, slippage, latency and capital lockup, and validate strictly out-of-sample after all costs; kill if edge exists only at displayed depth, zero latency or in-sample labels. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

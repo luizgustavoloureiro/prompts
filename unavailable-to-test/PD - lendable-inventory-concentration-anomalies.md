@@ -1,0 +1,5 @@
+# PD - lendable-inventory-concentration-anomalies (2026)
+
+Paper: https://www.paris-december.eu/sites/default/files/papers/2026/7431_Pan Yiming_2026_complete.pdf
+
+Prompt: Unavailable to test without paid data: build the research design for lendable inventory concentration and anomaly returns; needs securities-lending inventory/fee data (Markit/IHS). Research only, no automatic trades. Do not substitute survivorship-biased or restated free data; specify the exact point-in-time licensed dataset, licensing cost check, borrow/short-sale costs where relevant, walk-forward/out-of-sample protocol, drawdown/turnover reporting, and kill criteria stated first (kill if net OOS alpha <= 0 after all costs). Paper claims are unproven until replicated after costs. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

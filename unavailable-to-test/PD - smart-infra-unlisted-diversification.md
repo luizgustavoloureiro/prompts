@@ -1,0 +1,5 @@
+# PD - smart-infra-unlisted-diversification (2024)
+
+Paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4867086
+
+Prompt: Test whether well-diversified unlisted infrastructure portfolio construction and SAA benefit. Data gate first: this needs licensed unlisted infrastructure deal/return database; if unavailable stop and say so, never substitute look-ahead or survivorship-biased data. If licensed data exists: point-in-time universe, walk-forward/out-of-sample split frozen before tuning, charge spread/fees/slippage/financing and turnover at 1x and 2x assumed costs, report Sharpe, max drawdown, CVaR95 and capacity. Kill criteria stated first: kill if net OOS Sharpe does not beat the simple benchmark (60/40, 1/N or ERC as appropriate) or tail benefit vanishes at 2x costs. No score until licensed data exists. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

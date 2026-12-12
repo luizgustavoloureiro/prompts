@@ -1,0 +1,5 @@
+# PD - treasury-auction-demand-elasticity (2025)
+
+Paper: https://www.hbs.edu/ris/Publication%20Files/26-033_9bebc98f-09f9-4485-aae6-972388865b19.pdf
+
+Prompt: Test whether auction demand elasticity fell ~5x post-2010, yields no longer fall after strong auctions. Data/universe: confidential auction bidding schedules, secondary yields; point-in-time, no look-ahead, pre-register signal and rebalance. Costs: auction concession 1-5bp; report gross vs net, turnover, drawdown and capacity. Walk-forward out-of-sample (expanding window, untouched final holdout) vs duration/rating-matched benchmark. Kill criteria first: stop if elasticity estimate unstable across maturities OOS. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

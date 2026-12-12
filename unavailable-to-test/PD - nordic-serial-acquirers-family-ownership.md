@@ -1,0 +1,5 @@
+# PD - nordic-serial-acquirers-family-ownership (2025)
+
+Paper: https://lup.lub.lu.se/student-papers/search/publication/9194865
+
+Prompt: Unavailable to test faithfully without paid/licensed data: the core signal (nordic serial acquirer) needs proprietary event/deal/analyst/ownership/intraday or constituent-history data not in free sources; do not proxy it and claim replication. If licensed data is obtained, rebuild point-in-time events, pre-register window/benchmark, use next-open execution, 10/25/50bp costs plus borrow, cluster by event date, and judge on walk-forward/OOS and post-publication data only. Skeptical: announcement returns are not capturable alpha; check leakage, selection into the event, confounding concurrent news and multiple testing. Kill if net OOS effect <=0 or t<2. Research only, no automatic trades. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

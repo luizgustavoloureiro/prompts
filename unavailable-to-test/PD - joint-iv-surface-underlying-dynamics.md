@@ -1,0 +1,5 @@
+# PD - joint-iv-surface-underlying-dynamics (2024)
+
+Paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4319972
+
+Prompt: Estimate joint SPX return/IV-surface model on OptionMetrics 1996-2020 style data; validate straddle/strangle VaR and VIX distribution forecasts walk-forward vs delta-gamma-normal. State kill criteria first: kill if out-of-sample edge/forecast gain disappears after realistic costs (option bid-ask/half-spread per leg, underlying hedge slippage, fees, financing/margin and roll), if results hinge on one crisis/regime or a handful of days, or if point-in-time data cannot be obtained as named. Use walk-forward/expanding-window OOS with purged overlaps, report drawdown/tail loss and turnover, and compare the simplest benchmark (VIX/HAR/delta hedge/buy-and-hold as applicable). Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

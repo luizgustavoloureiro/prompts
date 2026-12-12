@@ -1,0 +1,5 @@
+# OB - bond-etf-hidden-liquidity-intraday (2024)
+
+Paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4788858
+
+Prompt: Test whether bond ETFs have higher hidden liquidity than equity ETFs unexplained by costs/PIN/pinging. Data/universe: licensed intraday order-book/trade data matched ETFs; point-in-time, no look-ahead, pre-register signal and rebalance. Costs: spread, hidden-order fill uncertainty; report gross vs net, turnover, drawdown and capacity. Walk-forward out-of-sample (expanding window, untouched final holdout) vs duration/rating-matched benchmark. Kill criteria first: stop if hidden liquidity gap vanishes with venue controls. Research only, no automatic trades. Use licensed Reuters/LSEG order-book depth via https://github.com/Refinitiv/Real-Time-SDK (EMA/ETA, MarketByOrder/MarketByPrice); SDK open source, feed needs entitlement. If licensed depth is unavailable, stop and say so - never fabricate book data. Include fees, spread, slippage, queue and latency, test out of sample after costs, state kill criteria first.

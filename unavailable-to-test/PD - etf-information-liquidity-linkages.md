@@ -1,0 +1,5 @@
+# PD - etf-information-liquidity-linkages (2026)
+
+Paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6324302
+
+Prompt: With ETF ownership, holdings, equity and corporate-bond trades, test liquidity-shock propagation asymmetry; bond leg needs TRACE-type data. Include all fees, spreads, turnover, financing/borrow and taxes where relevant; walk-forward/out-of-sample only, report drawdowns, pre-state kill criteria, and treat paper/vendor claims as unproven until replicated after costs. Research only, no automatic trades. Needs paid/licensed/proprietary data named in prompt; if unavailable stop and say so, never fabricate or substitute look-ahead data. No score until licensed data exists. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

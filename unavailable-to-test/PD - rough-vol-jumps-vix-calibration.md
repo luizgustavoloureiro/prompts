@@ -1,0 +1,5 @@
+# PD - rough-vol-jumps-vix-calibration (2025)
+
+Paper: https://arxiv.org/html/2510.19126v1/
+
+Prompt: Calibrate rough-OU tempered-stable jump model to Bloomberg VIX option quotes across many days (not one day); compare pricing errors vs Heston/Bergomi net of VIX option spreads. State kill criteria first: kill if out-of-sample edge/forecast gain disappears after realistic costs (option bid-ask/half-spread per leg, underlying hedge slippage, fees, financing/margin and roll), if results hinge on one crisis/regime or a handful of days, or if point-in-time data cannot be obtained as named. Use walk-forward/expanding-window OOS with purged overlaps, report drawdown/tail loss and turnover, and compare the simplest benchmark (VIX/HAR/delta hedge/buy-and-hold as applicable). Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

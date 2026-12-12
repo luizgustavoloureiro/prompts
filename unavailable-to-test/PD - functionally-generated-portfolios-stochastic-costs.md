@@ -1,0 +1,5 @@
+# PD - functionally-generated-portfolios-stochastic-costs (2025)
+
+Paper: https://arxiv.org/pdf/2507.09196
+
+Prompt: Test whether diversity/entropy-weighted FGPs beat value-weighted after stochastic spread costs. Data gate first: this needs licensed CRSP small-cap data with intraday bid-ask spreads 1994-2024; if unavailable stop and say so, never substitute look-ahead or survivorship-biased data. If licensed data exists: point-in-time universe, walk-forward/out-of-sample split frozen before tuning, charge spread/fees/slippage/financing and turnover at 1x and 2x assumed costs, report Sharpe, max drawdown, CVaR95 and capacity. Kill criteria stated first: kill if net OOS Sharpe does not beat the simple benchmark (60/40, 1/N or ERC as appropriate) or tail benefit vanishes at 2x costs. No score until licensed data exists. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.
