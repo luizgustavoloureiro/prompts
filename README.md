@@ -183,3 +183,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 28 (added 12 Dec 2026)
 
 20 more prompt files: 7 OB, 6 PD, 7 scored testable. Themes: microstructure/crypto/derivatives/methods: diffusion/T-KAN LOB, RL execution, auction design, option Greeks/variance swaps/vol surfaces, prediction-market calibration, perp basis/runs, AMM LVR, covariance cleaning.
+
+## Backfill batch 29 (added 12 Dec 2026)
+
+20 more prompt files: 8 PD, 12 scored testable. Themes: equity cross-section/factor timing audits, profitability/dividend/event studies, Brazil/Nordic/Italy value, equity-premium forecasting.
