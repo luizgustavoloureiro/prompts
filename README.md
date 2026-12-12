@@ -142,3 +142,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 18 (added 12 Dec 2026)
 
 20 more prompt files: 3 OB, 9 PD, 8 scored testable. Themes: FX carry/hedging, vol selling, 0DTE, CDS/bond ETFs, yield curve, order-flow forecasting.
+
+## Backfill batch 19 (added 12 Dec 2026)
+
+20 more prompt files: 4 OB, 6 PD, 10 scored testable. Themes: crypto microstructure/funding, dark/0DTE gamma, Black-Litterman variants, allocation libraries, friction-aware portfolio RL.
