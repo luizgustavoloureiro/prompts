@@ -191,3 +191,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 30 (added 12 Dec 2026)
 
 20 more prompt files: 8 PD, 12 scored testable. Themes: term structure/term premia, sovereign spreads, dollar/carry, commodity/gold, vol-managed and leveraged-ETF filters, bond factor momentum.
+
+## Backfill batch 31 (added 12 Dec 2026)
+
+20 more prompt files: 7 OB, 7 PD, 6 scored testable. Themes: crypto LOB/execution queue models, 0DTE/gamma/deep hedging, implied-moment/VRP premia, perp funding design, LVR, conformal VaR, Sharpe overfitting audit, MEV.
