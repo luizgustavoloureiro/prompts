@@ -1,0 +1,5 @@
+# PD - despac-reporting-quality-returns (2025)
+
+Paper: https://ideas.repec.org/a/wsi/qjfxxx/v15y2025i03ns2010139225500077.html
+
+Prompt: Link de-SPAC reporting-quality proxies to subsequent returns with filing-date lags; accruals measured in the merger year are not known at merger close, so any signal must use only proxy-statement information available then. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.

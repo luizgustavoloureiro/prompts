@@ -1,0 +1,5 @@
+# PD - cross-market-hedging-greeks-eurostoxx (2026)
+
+Paper: https://www.dnb.nl/en/publications/research-publications/working-paper-2026/878-cross-market-hedging-in-high-frequency-lessons-from-the-greeks/
+
+Prompt: EMIR regulatory minute-level Euro STOXX options/futures MM portfolios: gamma/vol-adjusted delta offset within a minute, weakened retaining positive delta in Apr 2025 tariff turmoil; proprietary regulatory data, design hedge-ratio monitor only. Research only, no automatic trades. Requires paid/proprietary data named above; if unavailable, stop and say so — never fabricate. Include transaction/borrow/financing costs where relevant, test out of sample, state kill criteria before building. Research only, no automatic trades. This needs paid/licensed/proprietary data as named above; if that data is unavailable, stop and say so - never fabricate it or substitute look-ahead data. Point-in-time only, include costs and liquidity, test out of sample after costs, state kill criteria first. No score until licensed data exists.
