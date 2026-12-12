@@ -179,3 +179,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 27 (added 12 Dec 2026)
 
 20 more prompt files: 1 OB, 8 PD, 11 scored testable. Themes: rates/credit/FX/commodities/portfolio: term-premium duration, sovereign butterflies, crossover/fixed-income factors, EM spreads, FX hedging, commodity seasonality, risk parity/CVaR, stock-bond correlation regimes.
+
+## Backfill batch 28 (added 12 Dec 2026)
+
+20 more prompt files: 7 OB, 6 PD, 7 scored testable. Themes: microstructure/crypto/derivatives/methods: diffusion/T-KAN LOB, RL execution, auction design, option Greeks/variance swaps/vol surfaces, prediction-market calibration, perp basis/runs, AMM LVR, covariance cleaning.
