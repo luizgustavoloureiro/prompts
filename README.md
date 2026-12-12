@@ -118,3 +118,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 12 (added 12 Dec 2026)
 
 20 more prompt files: 2 OB, 9 PD, 9 scored testable. Themes: equity events (CEO/CFO turnover, activism, ESG disagreement, guidance, short-selling, earnings options), factor timing/allocation, risk parity, vol control, currency hedging, retirement decumulation.
+
+## Backfill batch 13 (added 12 Dec 2026)
+
+20 more prompt files: 2 OB, 9 PD, 9 scored testable. Themes: crypto L2/LOB and AMM liquidity, shipping/REIT/NFT/token-unlock/cat-bond/housing/electricity/private-credit alt data, inflation/recession/FOMC macro signals, staking, natgas, carbon, causal/Hopfield methods.
