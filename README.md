@@ -199,3 +199,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batches 32-34 (added 12 Dec 2026)
 
 60 more prompt files in one push: equities/factors/events, rates/credit/FX/commodities/portfolio, microstructure/crypto/options/methods.
+
+## Mega-batch (300 files, added 12 Dec 2026)
+
+300 more prompt files in one push (25 OB, 153 PD, 122 testable): equities/factors/events, microstructure/execution, options/volatility, rates/credit/FX/commodities/macro, crypto/portfolio/ML. Deduped by normalized paper ID. Also duplicate cleanup: 13 duplicate files replaced with pointers to the kept file (697 files covered 684 unique papers before this batch).
