@@ -138,3 +138,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 17 (added 12 Dec 2026)
 
 20 more prompt files: 2 OB, 10 PD, 8 scored testable. Themes: equity factors/anomalies, PEAD variants, ML cross-section, retail imbalance.
+
+## Backfill batch 18 (added 12 Dec 2026)
+
+20 more prompt files: 3 OB, 9 PD, 8 scored testable. Themes: FX carry/hedging, vol selling, 0DTE, CDS/bond ETFs, yield curve, order-flow forecasting.
