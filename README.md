@@ -195,3 +195,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 31 (added 12 Dec 2026)
 
 20 more prompt files: 7 OB, 7 PD, 6 scored testable. Themes: crypto LOB/execution queue models, 0DTE/gamma/deep hedging, implied-moment/VRP premia, perp funding design, LVR, conformal VaR, Sharpe overfitting audit, MEV.
+
+## Backfill batches 32-34 (added 12 Dec 2026)
+
+60 more prompt files in one push: equities/factors/events, rates/credit/FX/commodities/portfolio, microstructure/crypto/options/methods.
