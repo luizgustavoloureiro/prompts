@@ -154,3 +154,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 21 (added 12 Dec 2026)
 
 20 more prompt files: 1 OB, 10 PD, 9 scored testable. Themes: options/VRP harvesting, sovereign CDS and convertible basis, FX/commodity carry and momentum, bond-ETF discounts and AP/borrow frictions, leveraged-ETF allocation.
+
+## Backfill batch 22 (added 12 Dec 2026)
+
+20 more prompt files: 9 OB, 4 PD, 7 scored testable. Themes: order-book jumps/fills/auctions, RL execution and market making, crypto networks/AMM liquidity, earnings and index events, anomaly overlap, cross-asset carry.
