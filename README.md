@@ -114,3 +114,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 11 (added 12 Dec 2026)
 
 20 more prompt files: 4 OB, 8 PD, 8 scored testable. Themes: execution/microstructure (hidden liquidity, iceberg, MPC, metaorders), auctions, vol surfaces, credit/FX-swap/swap-spread, VWAP/intraday execution, commodity basis, structured-product hedging.
+
+## Backfill batch 12 (added 12 Dec 2026)
+
+20 more prompt files: 2 OB, 9 PD, 9 scored testable. Themes: equity events (CEO/CFO turnover, activism, ESG disagreement, guidance, short-selling, earnings options), factor timing/allocation, risk parity, vol control, currency hedging, retirement decumulation.
