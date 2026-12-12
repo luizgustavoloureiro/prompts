@@ -106,3 +106,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 9 (added 11 Dec 2026)
 
 20 more prompt files: 3 OB, 9 PD, 8 scored testable. Themes: ML/AI methods — LOB transformers, LLM agents, GNN/alt-data, foundation models, conformal/Kelly/regime methods.
+
+## Backfill batch 10 (added 11 Dec 2026)
+
+20 more prompt files: 4 OB, 8 PD, 8 scored testable. Themes: market structure (circuit breakers, fractional, tick size, after-hours), lending/basis/systemic risk, leveraged ETF, overnight, bubbles, annuities.
