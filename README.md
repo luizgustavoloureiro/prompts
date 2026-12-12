@@ -130,3 +130,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 15 (added 12 Dec 2026)
 
 20 more prompt files: 0 OB, 13 PD, 7 scored testable. Themes: fund alpha/replication/flows, stablecoin/tokenized-MMF/RWA liquidity, distressed exchanges/backstops/LME, proxy voting, robust hedging/covariance, variance-swap premium.
+
+## Backfill batch 16 (added 12 Dec 2026)
+
+20 more prompt files: 0 OB, 13 PD, 7 scored testable. Themes: collectibles/art/wine/watches/cars, music royalties/IP, sports franchises, farmland/timber, invoice/P2P credit, life settlements, pharma royalties, litigation finance, infrastructure.
