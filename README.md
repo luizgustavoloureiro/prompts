@@ -134,3 +134,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 16 (added 12 Dec 2026)
 
 20 more prompt files: 0 OB, 13 PD, 7 scored testable. Themes: collectibles/art/wine/watches/cars, music royalties/IP, sports franchises, farmland/timber, invoice/P2P credit, life settlements, pharma royalties, litigation finance, infrastructure.
+
+## Backfill batch 17 (added 12 Dec 2026)
+
+20 more prompt files: 2 OB, 10 PD, 8 scored testable. Themes: equity factors/anomalies, PEAD variants, ML cross-section, retail imbalance.
