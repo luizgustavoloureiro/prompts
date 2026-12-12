@@ -122,3 +122,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 13 (added 12 Dec 2026)
 
 20 more prompt files: 2 OB, 9 PD, 9 scored testable. Themes: crypto L2/LOB and AMM liquidity, shipping/REIT/NFT/token-unlock/cat-bond/housing/electricity/private-credit alt data, inflation/recession/FOMC macro signals, staking, natgas, carbon, causal/Hopfield methods.
+
+## Backfill batch 14 (added 12 Dec 2026)
+
+20 more prompt files: 1 OB, 10 PD, 9 scored testable. Themes: energy/battery/weather, green/sukuk bonds, MBS/CLO/covenant-lite, fraud/forensic screens, T-bill/repo scarcity.
