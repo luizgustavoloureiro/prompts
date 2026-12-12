@@ -102,3 +102,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 8 (added 11 Dec 2026)
 
 20 more prompt files: 4 OB, 8 PD, 8 scored testable. Themes: prediction markets, carbon/climate, variance/credit risk premia, REIT/China/Japan/Brazil/India, pairs and commodity spreads.
+
+## Backfill batch 9 (added 11 Dec 2026)
+
+20 more prompt files: 3 OB, 9 PD, 8 scored testable. Themes: ML/AI methods — LOB transformers, LLM agents, GNN/alt-data, foundation models, conformal/Kelly/regime methods.
