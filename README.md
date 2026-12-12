@@ -162,3 +162,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 23 (added 12 Dec 2026)
 
 20 more prompt files. Themes: rates/credit/macro: RFQ liquidity, dealer inventory, EM credit, AT1 bail-in, QT, fallen angels, curve regimes.
+
+## Backfill batch 24 (added 12 Dec 2026)
+
+20 more prompt files. Themes: equity events: IPO sentiment/lockup, rights, payout, governance, tariffs/sanctions, loan fees, lobbying, advertising/R&D, elections/defense.
