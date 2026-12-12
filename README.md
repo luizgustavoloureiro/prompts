@@ -187,3 +187,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 29 (added 12 Dec 2026)
 
 20 more prompt files: 8 PD, 12 scored testable. Themes: equity cross-section/factor timing audits, profitability/dividend/event studies, Brazil/Nordic/Italy value, equity-premium forecasting.
+
+## Backfill batch 30 (added 12 Dec 2026)
+
+20 more prompt files: 8 PD, 12 scored testable. Themes: term structure/term premia, sovereign spreads, dollar/carry, commodity/gold, vol-managed and leveraged-ETF filters, bond factor momentum.
