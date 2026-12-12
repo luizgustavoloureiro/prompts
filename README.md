@@ -110,3 +110,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 10 (added 11 Dec 2026)
 
 20 more prompt files: 4 OB, 8 PD, 8 scored testable. Themes: market structure (circuit breakers, fractional, tick size, after-hours), lending/basis/systemic risk, leveraged ETF, overnight, bubbles, annuities.
+
+## Backfill batch 11 (added 12 Dec 2026)
+
+20 more prompt files: 4 OB, 8 PD, 8 scored testable. Themes: execution/microstructure (hidden liquidity, iceberg, MPC, metaorders), auctions, vol surfaces, credit/FX-swap/swap-spread, VWAP/intraday execution, commodity basis, structured-product hedging.
