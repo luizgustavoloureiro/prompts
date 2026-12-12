@@ -98,3 +98,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 7 (added 11 Dec 2026)
 
 20 more prompt files: 2 OB, 8 PD, 10 scored testable. Themes: Treasury/electricity book depth, FX/commodity/bond signals, macro nowcasting, backtest leakage/validation methodology.
+
+## Backfill batch 8 (added 11 Dec 2026)
+
+20 more prompt files: 4 OB, 8 PD, 8 scored testable. Themes: prediction markets, carbon/climate, variance/credit risk premia, REIT/China/Japan/Brazil/India, pairs and commodity spreads.
