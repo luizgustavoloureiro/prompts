@@ -170,3 +170,8 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 25 (added 12 Dec 2026)
 
 20 more prompt files. Themes: crypto/derivatives/methods: L2 states, MEV, whale flows, dividend futures, validator/mining, VVIX, deflated-Sharpe search, conformal/shrinkage.
+
+
+## Backfill batch 26 (added 12 Dec 2026)
+
+20 more prompt files: 1 OB, 4 PD, 15 scored testable. Themes: equity factors/events: profitability/quality, buybacks/payout, short interest, sector rotation, ESG screens, EM/India equity, momentum state-switching, leveraged low-vol.
