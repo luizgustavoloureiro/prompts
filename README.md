@@ -158,3 +158,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 22 (added 12 Dec 2026)
 
 20 more prompt files: 9 OB, 4 PD, 7 scored testable. Themes: order-book jumps/fills/auctions, RL execution and market making, crypto networks/AMM liquidity, earnings and index events, anomaly overlap, cross-asset carry.
+
+## Backfill batch 23 (added 12 Dec 2026)
+
+20 more prompt files. Themes: rates/credit/macro: RFQ liquidity, dealer inventory, EM credit, AT1 bail-in, QT, fallen angels, curve regimes.
