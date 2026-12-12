@@ -175,3 +175,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Backfill batch 26 (added 12 Dec 2026)
 
 20 more prompt files: 1 OB, 4 PD, 15 scored testable. Themes: equity factors/events: profitability/quality, buybacks/payout, short interest, sector rotation, ESG screens, EM/India equity, momentum state-switching, leveraged low-vol.
+
+## Backfill batch 27 (added 12 Dec 2026)
+
+20 more prompt files: 1 OB, 8 PD, 11 scored testable. Themes: rates/credit/FX/commodities/portfolio: term-premium duration, sovereign butterflies, crossover/fixed-income factors, EM spreads, FX hedging, commodity seasonality, risk parity/CVaR, stock-bond correlation regimes.
