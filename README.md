@@ -215,3 +215,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Mega-batch 4 (12500 files, added 12 Dec 2026)
 
 12500 more prompt files (1080 OB, 3038 PD, 8382 testable), deep result-focused prompts: precise rules, deterministic backtest, results table (return/Sharpe/Sortino/drawdown/win rate/turnover/exposure vs benchmark, gross vs net), in-sample vs out-of-sample/walk-forward, parameter sensitivity, regime breakdown, equity/drawdown outputs, kill criteria, and comparison vs the paper's claimed result. Themes: equities/factors/events/international, ML/alt-data, microstructure/execution/auctions, options/volatility, rates/credit/FX/commodities/macro, crypto/DeFi, portfolio/risk, trend/stat-arb. Years widened to 2009-2026 (arXiv q-fin largely harvested for 2023-2026 in earlier batches). Deduped by normalized paper ID (arXiv/SSRN/DOI) against existing files and within the batch.
+
+## Mega-batch 5 (12500 files, added 16 Dec 2026)
+
+12500 more prompt files including 18 daily-staged deep prompts (764 OB, 2657 PD, 9061 testable among the 12482 newly prepared), deep result-focused prompts: precise rules, deterministic backtest, results table (return/Sharpe/Sortino/drawdown/win rate/turnover/exposure vs benchmark, gross vs net), in-sample vs out-of-sample/walk-forward, parameter sensitivity, regime breakdown, equity/drawdown outputs, kill criteria, and comparison vs the paper's claimed result. Years 1990-2026 widened as needed. Deduped by normalized paper ID (arXiv/SSRN/DOI) against existing staging/repo files and within the batch.
