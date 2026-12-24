@@ -219,3 +219,7 @@ factor investing. Batches continue without per-batch chat approval.
 ## Mega-batch 5 (12500 files, added 16 Dec 2026)
 
 12500 more prompt files including 18 daily-staged deep prompts (764 OB, 2657 PD, 9061 testable among the 12482 newly prepared), deep result-focused prompts: precise rules, deterministic backtest, results table (return/Sharpe/Sortino/drawdown/win rate/turnover/exposure vs benchmark, gross vs net), in-sample vs out-of-sample/walk-forward, parameter sensitivity, regime breakdown, equity/drawdown outputs, kill criteria, and comparison vs the paper's claimed result. Years 1990-2026 widened as needed. Deduped by normalized paper ID (arXiv/SSRN/DOI) against existing staging/repo files and within the batch.
+
+## Mega-batch 6 (12500 files, added 24 Dec 2026)
+
+12500 more newly prepared prompt files (600 OB, 2568 PD, 9332 testable; the 117 daily-staged files of 16-24 Dec were pushed separately in commit 024c0edc and do not count toward this batch), deep result-focused prompts: precise rules, deterministic backtest, results table (return/Sharpe/Sortino/drawdown/win rate/turnover/exposure vs benchmark, gross vs net), in-sample vs out-of-sample/walk-forward, parameter sensitivity, regime breakdown, equity/drawdown outputs, kill criteria, and comparison vs the paper's claimed result. Years 1957-2026 widened as needed. Deduped by normalized paper ID (arXiv/SSRN/DOI) against existing staging/repo files and within the batch.
