@@ -1,0 +1,22 @@
+# PD - derivative-pricing-liquidity-risk-theory-evidence-credit-default (2011)
+
+Paper: https://doi.org/10.1111/j.1540-6261.2010.01630.x
+
+Paper claim (abstract/summary, unproven until replicated): We derive an equilibrium asset pricing model incorporating liquidity risk, derivatives, and short‐selling due to hedging of nontraded risk. We show that illiquid assets can have lower expected returns if the short‐sellers have more wealth, lower risk aversion, or shorter horizon. The pricing of liquidity risk is different for derivatives than for positive‐net‐supply assets, and depends on investors' net nontraded risk exposure. We estimate this model for the credit default swap market. We find strong evidence for an expected liquidity premium earned by the credit protection seller. The effect of liquidity risk is significant but economically small.
+
+Prompt: Build and evaluate 'Derivative Pricing with Liquidity Risk: Theory and Evidence from the Credit Default Swap Market' only if the paid/licensed data it needs is available: name the exact dataset and point-in-time fields briefly, and if unavailable stop and say so - never fabricate it or substitute look-ahead/restated data. No score until licensed data exists. Show the RESULT of applying this strategy, not just code. Research only, no automatic trades; claims are unproven until replicated after costs.
+
+## Exact rules to implement
+State the exact signal, entry/exit, universe, rebalance schedule, position sizing and every parameter with its default and the range you will test; flag any rule the paper leaves ambiguous and the choice you made. Costs: fees+spread+slippage at {0,5,10,25} bps per trade (intraday/options/perps: state bps, funding, borrow and latency separately); financing on any leverage at T-bill+spread. Gross and net both reported.
+
+## Deterministic backtest
+Deterministic, unit-tested implementation (fixed seed, next-bar fills, adjusted prices, no look-ahead in features, universe or corporate actions; signal uses only data <= t). Unit tests for signal, sizing, rebalance and endpoint/special cases. State sample, survivorship handling, and every ambiguity vs the paper.
+
+## Results table (required)
+Strategy vs benchmark (SPY / equal-weight / classic baseline as appropriate): total return, CAGR, volatility, Sharpe, Sortino, max drawdown, Calmar, win rate, turnover, number of trades, average/max exposure, benchmark return/Sharpe, and gross vs net of fees, spread, slippage and financing/borrow.
+
+## Validation
+In-sample vs out-of-sample/walk-forward split, parameter sensitivity across the stated ranges (full grid, not just the winner), regime/subperiod breakdown, and multiple-testing awareness (how many variants were tried). Output the equity curve and drawdown series (data + chart) for strategy vs benchmark.
+
+## Verdict and kill criteria
+State kill criteria before running: what net out-of-sample result means the strategy fails. Compare your net result with the paper's claimed result and explain the gap (costs, sample, universe, look-ahead, multiple testing, exposure/beta rather than alpha).
