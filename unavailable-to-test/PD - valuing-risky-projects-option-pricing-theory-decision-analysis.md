@@ -1,0 +1,22 @@
+# PD - valuing-risky-projects-option-pricing-theory-decision-analysis (1995)
+
+Paper: https://doi.org/10.1287/mnsc.41.5.795
+
+Paper claim (abstract/summary, unproven until replicated): In the academic literature and professional practice, there are a number of alternative and apparently competing methods for valuing risky projects. In this paper, we compare and contrast three different approaches: risk-adjusted discount-rate analysis, option pricing analysis, and decision analysis, focusing on the last two. We show that, in contrast to some of the claims made in the “real options” literature, when both option pricing and decision analysis methods are correctly applied, they must give consistent results. We also explore ways in which option pricing and decision analysis methods can be profitably integrated. In particular, we show how option pricing techniques can be used to simplify decision analysis when some risks can be hedged by trading and, conversely, how decision analysis techniques can be used to extend option pricing techniques to problems with incomplete secur
+
+Prompt: Build and evaluate 'Valuing Risky Projects: Option Pricing Theory and Decision Analysis' only if the paid/licensed data it needs is available: name the exact dataset and point-in-time fields briefly, and if unavailable stop and say so - never fabricate it or substitute look-ahead/restated data. No score until licensed data exists. Show the RESULT of applying this strategy, not just code. Research only, no automatic trades; claims are unproven until replicated after costs.
+
+## Exact rules to implement
+State the exact signal, entry/exit, universe, rebalance schedule, position sizing and every parameter with its default and the range you will test; flag any rule the paper leaves ambiguous and the choice you made. Costs: fees+spread+slippage at {0,5,10,25} bps per trade (intraday/options/perps: state bps, funding, borrow and latency separately); financing on any leverage at T-bill+spread. Gross and net both reported.
+
+## Deterministic backtest
+Deterministic, unit-tested implementation (fixed seed, next-bar fills, adjusted prices, no look-ahead in features, universe or corporate actions; signal uses only data <= t). Unit tests for signal, sizing, rebalance and endpoint/special cases. State sample, survivorship handling, and every ambiguity vs the paper.
+
+## Results table (required)
+Strategy vs benchmark (SPY / equal-weight / classic baseline as appropriate): total return, CAGR, volatility, Sharpe, Sortino, max drawdown, Calmar, win rate, turnover, number of trades, average/max exposure, benchmark return/Sharpe, and gross vs net of fees, spread, slippage and financing/borrow.
+
+## Validation
+In-sample vs out-of-sample/walk-forward split, parameter sensitivity across the stated ranges (full grid, not just the winner), regime/subperiod breakdown, and multiple-testing awareness (how many variants were tried). Output the equity curve and drawdown series (data + chart) for strategy vs benchmark.
+
+## Verdict and kill criteria
+State kill criteria before running: what net out-of-sample result means the strategy fails. Compare your net result with the paper's claimed result and explain the gap (costs, sample, universe, look-ahead, multiple testing, exposure/beta rather than alpha).
